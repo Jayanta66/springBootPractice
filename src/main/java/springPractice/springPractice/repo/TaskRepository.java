@@ -31,8 +31,8 @@ public interface TaskRepository extends JpaRepository<Task, Long>  {
 
 	
 	@Transactional
-	@Modifying
-	@Query(value="select t from task t where t.id=:id", nativeQuery=true)
-	void gall(@Param("id") Long id);
+//	@Query("select t from task t where t.id=:id")
+	@Query("SELECT t FROM Task t WHERE t.id = :id")
+	Task gall(@Param("id") Long id);
 
 }

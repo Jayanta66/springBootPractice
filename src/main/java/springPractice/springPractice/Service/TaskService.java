@@ -88,9 +88,9 @@ public class TaskService {
 
 
 
-	public void gallJpa(Long id, Task task) {
+	public Task gallJpa(Long id) {
 
-		repo.gall(id);
+		return repo.gall(id);
 		
 	}
 

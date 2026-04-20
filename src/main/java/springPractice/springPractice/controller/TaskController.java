@@ -88,8 +88,8 @@ public class TaskController {
 	
 	
 	@GetMapping("/jpa/{id}")
-	public ResponseEntity<?> gaal(@PathVariable("id") Long id, @RequestBody Task task){ 
-		service.gallJpa(id, task);	
+	public ResponseEntity<?> gaal(@PathVariable("id") Long id){ 
+		Task task=service.gallJpa(id);	
 		return ResponseEntity.ok(task);
 	}
 
